@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://organizedecore.pages.dev/sitemap.xml
